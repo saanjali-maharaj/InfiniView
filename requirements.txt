@@ -1,0 +1,10 @@
+torch>=2.0
+numpy<2
+pandas
+opencv-python-headless<4.12
+scikit-image
+streamlit>=1.40
+scipy
+matplotlib
+Pillow>=10
+pydicom

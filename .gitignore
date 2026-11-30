@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+.venv/
+venv/
+.env
+
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# Original medical imaging datasets
+*.dcm
+*.dicom
+data/CPAISD_test/
+
+# Temporary preprocessing output
+preprocessing/brain_montage.png
