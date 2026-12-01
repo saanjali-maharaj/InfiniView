@@ -627,7 +627,7 @@ The authors also acknowledge the WIRE developers for making the code implementat
 If you use the LRNN architecture in your research, please cite:
 
 ```bibtex
-@inproceedings{lrnns_2026,
+@inproceedings{lrnn_2026,
   title     = {Deep Learning with Learnable Product-Structured Activations},
   author    = {Maharaj, Saanjali and Nair, Prasanth B.},
   booktitle = {International Conference on Learning Representations},
@@ -662,7 +662,7 @@ RSNA 2026 Vibe Coding Hackathon.
 - Technical development, neural architectures, experimental
   design, and evaluation
 
-**Dr. Paramananad Maharaj**
+**Dr. Paramanand Maharaj**
 - Medical Chief of Staff, Eric Williams Medical Sciences Complex, Trinidad and Tobago
-- Consultant Radiologist, MBBS, FRCR
+- Lead Radiologist, Image Inn Ltd., Trinidad and Tobago
 - Clinical consultation and medical imaging perspectives
