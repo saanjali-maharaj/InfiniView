@@ -8,3 +8,4 @@ scipy
 matplotlib
 Pillow>=10
 pydicom
+pyarrow==19.0.1
