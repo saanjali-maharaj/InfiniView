@@ -240,6 +240,9 @@ The application will open in your browser.
 9. Export experimental configurations, predictions, metrics,
    optimization histories, and model weights.
 
+## Demo Video
+https://github.com/user-attachments/assets/e65063a3-69e7-4c9c-aec0-fa24e5fd58f6
+
 ## Experimental Evaluation
 
 InfiniView was evaluated on three example CT slices spanning the
